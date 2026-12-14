@@ -1,8 +1,0 @@
-<component name="ArtifactManager">
-  <artifact type="jar" name="COURSEWORK:jar">
-    <output-path>$PROJECT_DIR$/out/artifacts/COURSEWORK_jar</output-path>
-    <root id="archive" name="COURSEWORK.jar">
-      <element id="module-output" name="COURSEWORK" />
-    </root>
-  </artifact>
-</component>
